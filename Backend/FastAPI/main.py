@@ -6,6 +6,8 @@
 
 # Instala FastAPI: pip install "fastapi[all]"
 
+import utils.transport
+import utils.session
 from fastapi import FastAPI
 from routers import products, users, basic_auth_users, jwt_auth_users, users_db
 from fastapi.staticfiles import StaticFiles
